@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture Murder — Визитка</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      color: #222;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .card {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+      max-width: 400px;
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+    .anime-img {
+      width: 80px;
+      position: absolute;
+      bottom: 10px;
+      animation: float 3s ease-in-out infinite alternate;
+    }
+    .anime-left {
+      left: -30px;
+    }
+    .anime-right {
+      right: -30px;
+      animation-delay: 1.5s;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Culture Murder</h1>
+    <p>Username: <a href="https://t.me/vkmxxx" target="_blank">@vkmxxx</a></p>
+    <p>Project: <a href="https://t.me/vkkmurder" target="_blank">@vkkmurder</a></p>
+
+    <!-- Аниме тянки -->
+    <img src="https://i.imgur.com/7yUvePI.png" alt="Anime Girl Left" class="anime-img anime-left">
+    <img src="https://i.imgur.com/3v0xQbN.png" alt="Anime Girl Right" class="anime-img anime-right">
+  </div>
+</body>
+</html>
